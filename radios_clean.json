@@ -49,16 +49,7 @@
     "active": true,
     "verified_https": true
   },
-  {
-    "id": "rusia-anison-fm-9",
-    "name": "Anison fm",
-    "country": "Rusia",
-    "genre": "Rock",
-    "stream_url": "https://anison.fm/anison.m3u",
-    "backup_stream_url": "",
-    "active": true,
-    "verified_https": true
-  },
+  
   {
     "id": "rusia-deep-one-radio-10",
     "name": "Deep One Radio",
