@@ -64,7 +64,7 @@
     "name": "Deep One Radio",
     "country": "Rusia",
     "genre": "Electronic",
-    "stream_url": "https://stream.deep1.ru:8000/deep1mp3?type=.mp3/;stream.mp3",
+    "stream_url": "https://stream.deep1.ru:8000/deep1mp3",
     "backup_stream_url": "",
     "active": true,
     "verified_https": true
@@ -94,7 +94,7 @@
     "name": "Big Tunes Radio bass",
     "country": "Rusia",
     "genre": "Metal",
-    "stream_url": "https://bigtunesradio.com:8000/bass.mp3?type=.mp3/;stream.mp3",
+    "stream_url": "https://bigtunesradio.com:8000/bass.mp3",
     "backup_stream_url": "",
     "active": true,
     "verified_https": true
@@ -204,7 +204,7 @@
     "name": "1 Oldies",
     "country": "Alemania",
     "genre": "60s-70s-80s-90s",
-    "stream_url": "https://1-oldies.stream.laut.fm/1-oldies?t302=2019-01-31_22-35-10&uuid=dce575d5-2c13-4bed-88d4-689e533903f1",
+    "stream_url": "https://1-oldies.stream.laut.fm/1-oldies",
     "backup_stream_url": "",
     "active": true,
     "verified_https": true
@@ -274,7 +274,7 @@
     "name": "Vocaloid Radio",
     "country": "Japon",
     "genre": "Anime",
-    "stream_url": "https://stream.zeno.fm/0qmy834zm7zuv?aw_0_req_lsid=466c98abd83ac97274346856d171d0ba",
+    "stream_url": "https://stream.zeno.fm/0qmy834zm7zuv",
     "backup_stream_url": "https://radio.noeko.media/stream.mp3",
     "active": true,
     "verified_https": true
@@ -454,8 +454,8 @@
     "name": "Antenne AC Radio",
     "country": "Alemania",
     "genre": "News,Pop",
-    "stream_url": "https://stream.lokalradio.nrw/444z5bb?t=1781102007667&listenerid=196b4b4bc1d1ac4f52fcf98eeff4e532&aw_0_req.userConsentV2=CQllpoAQllpoAAFADBDECiFsAP_gAEPgAAYgG4QEQAGAAZAA8ACQAFgAMgAhABfAE4ANUAdwBEwD9gIqAXmAvYBuAF5wDwAGAAZAA8ACQAFgAMgAhABfAE4ANUAdwBEwD9gIqAXmAAAA.IG4QEQAGAAZAA8ACQAFgAMgAhABfAE4ANUAdwBEwD9gIqAXmAvYBuAAA.f_wACHwAAAAA",
-    "backup_stream_url": "https://antenneac--di--nacs-ais-lgc--06--cdn.cast.addradio.de/antenneac/live/mp3/high",
+    "stream_url": "https://antenneac--di--nacs-ais-lgc--06--cdn.cast.addradio.de/antenneac/live/mp3/high",
+    "backup_stream_url": "https://stream.lokalradio.nrw/444z5bb",
     "active": true,
     "verified_https": true
   },
@@ -475,7 +475,7 @@
     "country": "Alemania",
     "genre": "Mixed",
     "stream_url": "https://stream.radiogroup.de/radio-potsdam/mp3-192/",
-    "backup_stream_url": "https://stream.radiogroup.de/radio-potsdam/mp3-192/?ref=website",
+    "backup_stream_url": "",
     "active": true,
     "verified_https": true
   },
@@ -554,7 +554,7 @@
     "name": "Love FM",
     "country": "Italia",
     "genre": "pop",
-    "stream_url": "https://ice07.fluidstream.net/lovefm.mp3?type=.mp3",
+    "stream_url": "https://ice07.fluidstream.net/lovefm.mp3",
     "backup_stream_url": "",
     "active": true,
     "verified_https": true
@@ -594,7 +594,7 @@
     "name": "classic 105 radio app",
     "country": "Italia",
     "genre": "Classics (70s-80s-90s)",
-    "stream_url": "https://icy.unitedradio.it/105Classics.mp3?type=.mp3/;stream.mp3",
+    "stream_url": "https://icy.unitedradio.it/105Classics.mp3",
     "backup_stream_url": "",
     "active": true,
     "verified_https": true
@@ -614,7 +614,7 @@
     "name": "Zone Mix",
     "country": "Francia",
     "genre": "Electronic House Pop",
-    "stream_url": "https://zone-mix.stream.laut.fm/zone-mix?t302=2018-02-12_08-42-17&uuid=960992d8-7019-468f-8628-5cec46e9fa42",
+    "stream_url": "https://zone-mix.stream.laut.fm/zone-mix",
     "backup_stream_url": "",
     "active": true,
     "verified_https": true
@@ -654,8 +654,8 @@
     "name": "Radio Psr 90er",
     "country": "",
     "genre": "90s",
-    "stream_url": "https://streams.radiopsr.de/psr-90er/mp3-192/www.radio-browser.info/play.m3u8",
-    "backup_stream_url": "https://regiocast.streamabc.net/regc-psr90er3200690-mp3-192-1068091?sABC=6o35853s%230%23315q43sr5sp97s02sqr2698r9ss3q34s%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1798669631",
+    "stream_url": "https://regiocast.streamabc.net/regc-psr90er3200690-mp3-192-1068091",
+    "backup_stream_url": "https://streams.radiopsr.de/psr-90er/mp3-128/liveonlineradio",
     "active": true,
     "verified_https": true
   },
@@ -679,4 +679,4 @@
     "active": true,
     "verified_https": true
   }
-]
+] 
